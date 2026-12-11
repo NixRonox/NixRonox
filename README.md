@@ -1,28 +1,28 @@
 <div align="center">
 
-<img src="assets/hero-light.svg#gh-light-mode-only" width="100%" alt="NixRonox — product background, now building AI applications" />
-<img src="assets/hero-dark.svg#gh-dark-mode-only" width="100%" alt="NixRonox — product background, now building AI applications" />
+<img src="assets/hero-light.svg?v=3#gh-light-mode-only" width="100%" alt="NixRonox — product background, now building AI applications" />
+<img src="assets/hero-dark.svg?v=3#gh-dark-mode-only" width="100%" alt="NixRonox — product background, now building AI applications" />
 
 </div>
 
 <div align="center">
 
-<img src="assets/focus-light.svg#gh-light-mode-only" width="100%" alt="Focus: agent skill library, knowledge-base engineering, AI application development" />
-<img src="assets/focus-dark.svg#gh-dark-mode-only" width="100%" alt="Focus: agent skill library, knowledge-base engineering, AI application development" />
+<img src="assets/focus-light.svg?v=3#gh-light-mode-only" width="100%" alt="Focus: agent skill library, knowledge-base engineering, AI application development" />
+<img src="assets/focus-dark.svg?v=3#gh-dark-mode-only" width="100%" alt="Focus: agent skill library, knowledge-base engineering, AI application development" />
 
 </div>
 
 <div align="center">
 
-<img src="assets/notes-light.svg#gh-light-mode-only" width="100%" alt="Notes on skill consolidation, the knowledge base as agent context, and validating from zero" />
-<img src="assets/notes-dark.svg#gh-dark-mode-only" width="100%" alt="Notes on skill consolidation, the knowledge base as agent context, and validating from zero" />
+<img src="assets/notes-light.svg?v=3#gh-light-mode-only" width="100%" alt="Notes on skill consolidation, the knowledge base as agent context, and validating from zero" />
+<img src="assets/notes-dark.svg?v=3#gh-dark-mode-only" width="100%" alt="Notes on skill consolidation, the knowledge base as agent context, and validating from zero" />
 
 </div>
 
 <div align="center">
 
-<img src="assets/tech-light.svg#gh-light-mode-only" width="100%" alt="Toolkit: Go, TypeScript, Python, Nix, Node.js, Linux, Blender, Godot" />
-<img src="assets/tech-dark.svg#gh-dark-mode-only" width="100%" alt="Toolkit: Go, TypeScript, Python, Nix, Node.js, Linux, Blender, Godot" />
+<img src="assets/tech-light.svg?v=3#gh-light-mode-only" width="100%" alt="Toolkit: Go, TypeScript, Python, Nix, Node.js, Linux, Blender, Godot" />
+<img src="assets/tech-dark.svg?v=3#gh-dark-mode-only" width="100%" alt="Toolkit: Go, TypeScript, Python, Nix, Node.js, Linux, Blender, Godot" />
 
 </div>
 
@@ -39,8 +39,8 @@
 
 <div align="center">
 
-<img src="assets/rule-light.svg#gh-light-mode-only" width="100%" alt="" />
-<img src="assets/rule-dark.svg#gh-dark-mode-only" width="100%" alt="" />
+<img src="assets/rule-light.svg?v=3#gh-light-mode-only" width="100%" alt="" />
+<img src="assets/rule-dark.svg?v=3#gh-dark-mode-only" width="100%" alt="" />
 
 <sub>Profile README lives in <a href="https://github.com/NixRonox/NixRonox">NixRonox/NixRonox</a> · design language borrowed from <a href="https://xinrui-z.github.io">xinrui-z.github.io</a></sub>
 
