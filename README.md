@@ -28,8 +28,10 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=NixRonox&background=FFFFFF&border=FFFFFF&hide_border=true&ring=0B7A34&fire=0B7A34&currStreakLabel=0B7A34&currStreakNum=111111&sideNums=111111&sideLabels=666666&dates=666666&stroke=DDDDDD#gh-light-mode-only" width="495" alt="Contribution streak" />
-<img src="https://streak-stats.demolab.com?user=NixRonox&background=0E0E0E&border=0E0E0E&hide_border=true&ring=39E07A&fire=39E07A&currStreakLabel=39E07A&currStreakNum=F0F0F0&sideNums=F0F0F0&sideLabels=CCCCCC&dates=CCCCCC&stroke=3C3C3C#gh-dark-mode-only" width="495" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NixRonox&background=0E0E0E&border=0E0E0E&hide_border=true&ring=39E07A&fire=39E07A&currStreakLabel=39E07A&currStreakNum=F0F0F0&sideNums=F0F0F0&sideLabels=CCCCCC&dates=CCCCCC&stroke=3C3C3C" />
+  <img src="https://streak-stats.demolab.com?user=NixRonox&background=FFFFFF&border=FFFFFF&hide_border=true&ring=0B7A34&fire=0B7A34&currStreakLabel=0B7A34&currStreakNum=111111&sideNums=111111&sideLabels=666666&dates=666666&stroke=DDDDDD" width="495" alt="Contribution streak" />
+</picture>
 
 [![Email](https://img.shields.io/badge/EMAIL-NixRonox%40outlook.com-111111?style=flat-square&labelColor=3a3a3a&logo=maildotru&logoColor=ffffff)](mailto:NixRonox@outlook.com)
 [![Followers](https://img.shields.io/github/followers/NixRonox?style=flat-square&label=FOLLOWERS&labelColor=3a3a3a&color=111111&logo=github&logoColor=ffffff)](https://github.com/NixRonox?tab=followers)
